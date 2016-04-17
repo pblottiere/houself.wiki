@@ -73,8 +73,11 @@ What you need
 Diagram
 -------
 
-Program your home made Arduino
-------------------------------
+Build
+-----
+
+Program
+-------
 
 To upload a program on your home made Arduino, you'll need a AVR-ISP (In-System
 Programer). Here, we use another Arduino to do it.
@@ -82,7 +85,7 @@ Programer). Here, we use another Arduino to do it.
 Firstly, build your home made arduino with the ATMEGA-328p then link it with
 your AVR-ISP (the *real* Arduino) as below :
 
-![http://www.arduino.cc/en/Tutorial/ArduinoISP](/images/BreadboardAVR.png)
+![http://www.arduino.cc/en/Tutorial/ArduinoISP](BreadboardAVR.png)
 
 Resources
 ---------
