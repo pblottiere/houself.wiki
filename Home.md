@@ -1,54 +1,41 @@
 **Dominus** is a testing project that is aimed to build a full home automation
 system. But watch out, Dominus will become the master of your own house!
 
-Philosophy
-==========
+# Philosophy
 
 TODO
 
-Compilation
-===========
+# Compilation
 
-Dependancies
-------------
+## Dependancies
 
-```
-apt-get install libzmq-dev libcurlpp-dev arduino-core screen
-```
+    apt-get install libzmq-dev libcurlpp-dev arduino-core screen
 
-Compilation
------------
+## Compilation
 
 Default compilation:
 
-```
-mkdir build
-cd build
-cmake ..
-make
-```
+    mkdir build
+    cd build
+    cmake ..
+    make
 
 To indicate your wifi access point name, password and server IP/port, run:
 
-```
-mkdir build
-cd build
-cmake -DESSID=your_essid -DPASSWORD=your_password -DSERVER_IP=XXX.XXX.XXX.XXX \
+    mkdir build
+    cd build
+    cmake -DESSID=your_essid -DPASSWORD=your_password -DSERVER_IP=XXX.XXX.XXX.XXX \
       -DSERVER_PORT=XXXX ..
-make
-```
+    make
 
 If you just want to compile OS libs and bins (without arduino stuff), run:
 
-```
-mkdir build
-cd build
-cmake -DOS_ONLY=ON ..
-make
-```
+    mkdir build
+    cd build
+    cmake -DOS_ONLY=ON ..
+    make
 
-First test
-==========
+# First test
 
 During the make step, some *.hex* file are compiled. These files can be
 uploaded on an arduino UNO thanks to an easy peasy script :
@@ -57,27 +44,20 @@ uploaded on an arduino UNO thanks to an easy peasy script :
 For example, you can upload a *blink.hex* file which blinks the on board led
 13 of your arduino UNO board :
 
-```
-./src/tools/arduino/upload/dominus_arduino_upload /dev/ttyACM0 \
+    ./src/tools/arduino/upload/dominus_arduino_upload /dev/ttyACM0 \
     build/src/tools/arduino/blink/blink.hex
-```
 
-DIY : low cost arduino uno
-==========================
+# DIY : low cost arduino uno
 
 In this part, we'll see how to build it's own Arduino UNO!
 
-What you need
--------------
+## What you need
 
-Diagram
--------
+## Diagram
 
-Build
------
+## Build
 
-Program
--------
+## Program
 
 To upload a program on your home made Arduino, you'll need a AVR-ISP (In-System
 Programer). Here, we use another Arduino to do it.
@@ -87,8 +67,7 @@ your AVR-ISP (the *real* Arduino) as below :
 
 ![Arduino as ISP](BreadboardAVR.png)
 
-Resources
----------
+## Resources
 
 http://www.makeuseof.com/tag/dont-spend-money-on-an-arduino-build-your-own-for-much-less/
 http://www.open-electronics.org/arduino-isp-in-system-programming-and-stand-alone-circuits/
