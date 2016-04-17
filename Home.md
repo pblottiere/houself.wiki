@@ -67,7 +67,7 @@ your AVR-ISP (the *real* Arduino) as below :
 
 ![Arduino as ISP][BreadboardAVR]
 
-[BreadboardAVR]: https://github.com/pblottiere/dominus/wiki/BreadboardAVR.png "Logo Title Text 2"
+[BreadboardAVR]: https://github.com/pblottiere/dominus/wiki/BreadboardAVR.png
 
 ## Resources
 
