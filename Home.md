@@ -65,7 +65,9 @@ Programer). Here, we use another Arduino to do it.
 Firstly, build your home made arduino with the ATMEGA-328p then link it with
 your AVR-ISP (the *real* Arduino) as below :
 
-![Arduino as ISP](BreadboardAVR.png)
+![Arduino as ISP][BreadboardAVR]
+
+[BreadboardAVR]: https://github.com/pblottiere/dominus/wiki/BreadboardAVR.png "Logo Title Text 2"
 
 ## Resources
 
