@@ -3,39 +3,32 @@ system. But watch out, Dominus will become the master of your own house!
 
 # Philosophy
 
-TODO
+DIY!!!
 
 # Compilation
 
-## Dependancies
+#### Requirements
+
+Debian:
 
     apt-get install libzmq-dev libcurlpp-dev arduino-core screen
 
-## Compilation
+Ubuntu:
 
-Default compilation:
+    apt-get install libzmq-dev libcurl4-openssl-dev arduino-core screen
 
-    mkdir build
-    cd build
-    cmake ..
-    make
+#### Compilation
 
-To indicate your wifi access point name, password and server IP/port, run:
+To compile, Dominus needs your access point, password and domoticz server
+IP/port:
 
     mkdir build
     cd build
-    cmake -DESSID=your_essid -DPASSWORD=your_password -DSERVER_IP=XXX.XXX.XXX.XXX \
-      -DSERVER_PORT=XXXX ..
+    cmake -DESSID=your_essid -DPASSWORD=your_password -DSERVER_IP=XXX.XXX.XXX.XXX -DSERVER_PORT=XXXX ..
     make
+    make install
 
-If you just want to compile OS libs and bins (without arduino stuff), run:
-
-    mkdir build
-    cd build
-    cmake -DOS_ONLY=ON ..
-    make
-
-# First test
+#### First test
 
 During the make step, some *.hex* file are compiled. These files can be
 uploaded on an arduino UNO thanks to an easy peasy script :
@@ -44,33 +37,66 @@ uploaded on an arduino UNO thanks to an easy peasy script :
 For example, you can upload a *blink.hex* file which blinks the on board led
 13 of your arduino UNO board :
 
-    ./src/tools/arduino/upload/dominus_arduino_upload /dev/ttyACM0 \
-    build/src/tools/arduino/blink/blink.hex
+    dominus_arduino_upload /dev/ttyACM0 build/src/tools/arduino/blink/blink.hex
 
-# DIY : low cost arduino uno
+# Electronic devices
 
-In this part, we'll see how to build it's own Arduino UNO!
+The aim is to be able to build:
 
-## What you need
+- voltage regulator : necessary for ISP programmer and Arduino-like board
+- ISP programmer as an Arduino shield: allows to upload hex file on ATmega
+- Arduino-like board
 
-## Diagram
+#### Voltage regulator
 
-## Build
+Components:
+- prototypage board
+- 1 red led
+- 1 resistor 200 Ohm
+- 2 470 uf electrolytic capacitor
+- 1 47 uf electrolytic capacitor
+- 1 5v voltage regulator (L7805)
+- 1 3.3v voltage regulator (AMS1117)
+- DC Female Power
 
-## Program
+#### ISP programmer
 
+Components:
+- prototypage board
+- 1 Arduino Uno (the only one we need)
+- 1 DIP socket 28 pin
+- 1 resistor 10k Ohm
+- 1 Crystal 16 MHz
+- 2 Capacitor ceramic 22pf
+- pin header
+
+To upload an hex file thanks to the ISP programmer on an ATmega linked on the
+shield:
+
+    dominus_arduino_upload_as_isp /dev/ttyACM0 build/src/tools/arduino/blink/blink.hex
+
+#### Arduino-like board
+
+<!---
 To upload a program on your home made Arduino, you'll need a AVR-ISP (In-System
 Programer). Here, we use another Arduino to do it.
 
 Firstly, build your home made arduino with the ATMEGA-328p then link it with
 your AVR-ISP (the *real* Arduino) as below :
 
+-->
+<!---
 ![Arduino as ISP][BreadboardAVR]
 
 [BreadboardAVR]: https://github.com/pblottiere/dominus/wiki/BreadboardAVR.png
 
+Then, upload the ArduinoISP sketch. Finally, use the "Upload using programmer".
+-->
+
 ## Resources
 
 http://www.makeuseof.com/tag/dont-spend-money-on-an-arduino-build-your-own-for-much-less/
+
 http://www.open-electronics.org/arduino-isp-in-system-programming-and-stand-alone-circuits/
+
 http://www.arduino.cc/en/Tutorial/ArduinoISP
