@@ -73,6 +73,11 @@ PCB (invalid size):
 
 [![Test2](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/alim/svg/alim_etch_copper_bottom_mirror.svg)]
 
+
+
+[[https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/alim/svg/alim_etch_copper_bottom_mirror.svg|alt=octocat]]
+
+
 ![PCB2][VoltageRegulatorCopperBelow]
 ![PCB3][VoltageRegulatorCompoAbove]
 
