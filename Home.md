@@ -50,6 +50,9 @@ The aim is to be able to build:
 - ISP programmer as an Arduino shield: allows to upload hex file on ATmega
 - Arduino-like board
 
+The Fritzing software is used to build the PCB views. Thus, some *.fzz* files
+are availbale in the **doc/hardware** directory.
+
 #### Voltage regulator
 
 Components:
@@ -62,11 +65,7 @@ Components:
 - 1 3.3v voltage regulator (AMS1117)
 - DC Female Power
 
-Breadboard:
-
-TODO
-
-PCB (invalid size):
+PCB:
 
 [![VoltageRegulatorCopperAbove](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/alim/svg/alim_etch_copper_bottom_mirror.png)](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/alim/svg/alim_etch_copper_bottom_mirror.png)
 [![VoltageRegulatorCopperBelow](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/alim/svg/alim_etch_copper_bottom.png)](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/alim/svg/alim_etch_copper_bottom.png)
@@ -83,8 +82,20 @@ Components:
 - 2 Capacitor ceramic 22pf
 - pin header
 
-To upload an hex file thanks to the ISP programmer on an ATmega linked on the
-shield:
+PCB:
+
+[![ISPCopperAbove](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/isp/svg/isp_etch_copper_bottom_mirror.png)](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/isp/svg/isp_etch_copper_bottom_mirror.png)
+[![ISPCopperBelow](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/isp/svg/isp_etch_copper_bottom.png)](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/isp/svg/isp_etch_copper_bottom.png)
+[![ISPCompoAbove](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/isp/svg/isp_etch_silk_top_mirror.png)](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/isp/svg/isp_etch_silk_top_mirror.png)
+
+To be able to upload an *hex* file on an ATmega with the Arduino as an ISP
+programmer, you firstly have to upload the script
+*/usr/share/arduino/examples/ArduinoISP/ArduinoISP.ino*.
+
+TODO : script dominus_prepare_arduino_isp
+
+Then, to upload an *hex* file thanks to the ISP programmer on an ATmega linked
+on the shield:
 
     dominus_arduino_upload_as_isp /dev/ttyACM0 build/src/tools/arduino/blink/blink.hex
 
