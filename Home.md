@@ -119,8 +119,9 @@ Breadboard:
 
 PCB:
 
-[![ArduinoLikeMirror](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/atmega/svg/atmega_etch_copper_bottom_mirror.png)](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/atmega/svg/atmega_etch_copper_bottom_mirror.png)
-[![ArduinoLikeBottom](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/atmega/svg/atmega_etch_copper_bottom.png)](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/atmega/svg/atmega_etch_copper_bottom.png)
+[![DoBoardPCBFull](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/atmega/imgs/atmega_pcb.png)](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/atmega/imgs/atmega_pcb.png)
+[![DoBoardPCBAbove](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/atmega/imgs/atmega_etch_copper_bottom_mirror.png)](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/atmega/imgs/atmega_etch_copper_bottom_mirror.png)
+[![DoBoardPCBBelow](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/atmega/imgs/atmega_etch_copper_bottom.png)](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/atmega/imgs/atmega_etch_copper_bottom.png)
 
 ## Mock Arduino
 
