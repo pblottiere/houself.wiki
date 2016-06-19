@@ -86,7 +86,7 @@ PCB:
 
 [![ISPCopperAbove](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/isp/svg/isp_etch_copper_bottom_mirror.png)](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/isp/svg/isp_etch_copper_bottom_mirror.png)
 [![ISPCopperBelow](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/isp/svg/isp_etch_copper_bottom.png)](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/isp/svg/isp_etch_copper_bottom.png)
-[![ISPCompoAbove](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/isp/svg/isp_etch_silk_top_mirror.png)](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/isp/svg/isp_etch_silk_top_mirror.png)
+[![ISPCompoAbove](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/isp/svg/isp_etch_silk_bottom_mirror.png)](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/isp/svg/isp_etch_silk_bottom_mirror.png)
 
 To be able to upload an *hex* file on an ATmega with the Arduino as an ISP
 programmer, you firstly have to upload the script
