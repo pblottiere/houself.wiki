@@ -28,6 +28,9 @@ IP/port:
     make
     make install
 
+Indeed, Dominus will send the collected data to a Domoticz server (TODO: link to
+Domoticz)!
+
 #### First test
 
 During the make step, some *.hex* file are compiled. These files can be
@@ -50,7 +53,7 @@ The aim is to be able to build:
 #### Voltage regulator
 
 Components:
-- prototypage board
+- prototypage board (10 pins x 10 pins)
 - 1 red led
 - 1 resistor 200 Ohm
 - 2 470 uf electrolytic capacitor
@@ -58,6 +61,20 @@ Components:
 - 1 5v voltage regulator (L7805)
 - 1 3.3v voltage regulator (AMS1117)
 - DC Female Power
+
+Breadboard:
+
+TODO
+
+PCB (invalid size):
+
+![PCB1][VoltageRegulatorCopperAbove]
+![PCB2][VoltageRegulatorCopperBelow]
+![PCB3][VoltageRegulatorCompoAbove]
+
+[VoltageRegulatorCopperAbove]: https://github.com/pblottiere/dominus/doc/hardware/schematics/alim/svg/alim_etch_copper_bottom_mirror.svg
+[VoltageRegulatorCopperBelow]: https://github.com/pblottiere/dominus/doc/hardware/schematics/alim/svg/alim_etch_copper_bottom.svg
+[VoltageRegulatorCompoAbove]: https://github.com/pblottiere/dominus/doc/hardware/schematics/alim/svg/alim_etch_silk_top_mirror.svg
 
 #### ISP programmer
 
@@ -92,6 +109,10 @@ your AVR-ISP (the *real* Arduino) as below :
 
 Then, upload the ArduinoISP sketch. Finally, use the "Upload using programmer".
 -->
+
+## Mock Arduino
+
+TODO
 
 ## Resources
 
