@@ -101,6 +101,22 @@ on the shield:
 
 #### Arduino-like board
 
+Components:
+- prototypage board
+- 1 DIP socket 28 pin
+- 1 resistor 10k Ohm
+- 1 resistor 330 Ohm
+- 1 LED
+- 1 Crystal 16 MHz
+- 2 Capacitor ceramic 22pf
+- pin header
+
+You can use the alimentation board previously described to supply.
+
+Breadboard:
+
+![ATmegaBoard](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/atmega/atmega_bb.png)
+
 <!---
 To upload a program on your home made Arduino, you'll need a AVR-ISP (In-System
 Programer). Here, we use another Arduino to do it.
