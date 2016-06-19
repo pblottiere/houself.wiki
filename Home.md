@@ -117,21 +117,10 @@ Breadboard:
 
 ![ATmegaBoard](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/atmega/atmega_bb.png)
 
-<!---
-To upload a program on your home made Arduino, you'll need a AVR-ISP (In-System
-Programer). Here, we use another Arduino to do it.
+PCB:
 
-Firstly, build your home made arduino with the ATMEGA-328p then link it with
-your AVR-ISP (the *real* Arduino) as below :
-
--->
-<!---
-![Arduino as ISP][BreadboardAVR]
-
-[BreadboardAVR]: https://github.com/pblottiere/dominus/wiki/BreadboardAVR.png
-
-Then, upload the ArduinoISP sketch. Finally, use the "Upload using programmer".
--->
+[![ArduinoLikeMirror](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/atmega/svg/atmega_etch_copper_bottom_mirror.png)](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/atmega/svg/atmega_etch_copper_bottom_mirror.png)
+[![ArduinoLikeBottom](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/atmega/svg/atmega_etch_copper_bottom.png)](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/atmega/svg/atmega_etch_copper_bottom.png)
 
 ## Mock Arduino
 
