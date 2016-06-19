@@ -69,20 +69,13 @@ TODO
 PCB (invalid size):
 
 ![PCB1][VoltageRegulatorCopperAbove]
-[VoltageRegulatorCopperAbove]: https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/alim/svg/alim_etch_copper_bottom_mirror.png "Test"
-
-[![Test2](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/alim/svg/alim_etch_copper_bottom_mirror.png)]
-
-
-
-[[https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/alim/svg/alim_etch_copper_bottom_mirror.png|alt=octocat]]
-
+[VoltageRegulatorCopperAbove]: https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/alim/svg/alim_etch_copper_bottom_mirror.png
 
 ![PCB2][VoltageRegulatorCopperBelow]
-![PCB3][VoltageRegulatorCompoAbove]
+[VoltageRegulatorCopperBelow]: https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/alim/svg/alim_etch_copper_bottom.png
 
-[VoltageRegulatorCopperBelow]: https://github.com/pblottiere/dominus/doc/hardware/schematics/alim/svg/alim_etch_copper_bottom.png
-[VoltageRegulatorCompoAbove]: https://github.com/pblottiere/dominus/doc/hardware/schematics/alim/svg/alim_etch_silk_top_mirror.png
+![PCB3][VoltageRegulatorCompoAbove]
+[VoltageRegulatorCompoAbove]: https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/alim/svg/alim_etch_silk_top_mirror.png
 
 #### ISP programmer
 
