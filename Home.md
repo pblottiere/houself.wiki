@@ -115,7 +115,7 @@ You can use the alimentation board previously described to supply.
 
 Breadboard:
 
-![ATmegaBoard](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/atmega/atmega_bb.png)
+![ATmegaBoard](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/atmega/svg/atmega_bb.png)
 
 PCB:
 
