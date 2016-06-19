@@ -99,7 +99,7 @@ on the shield:
 
     dominus_arduino_upload_as_isp /dev/ttyACM0 build/src/tools/arduino/blink/blink.hex
 
-#### Arduino-like board
+#### Dominus board
 
 Components:
 - prototypage board
@@ -115,7 +115,7 @@ You can use the alimentation board previously described to supply.
 
 Breadboard:
 
-![ATmegaBoard](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/atmega/svg/atmega_bb.png)
+![DoBoardBB](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/atmega/imgs/atmega_bb.png)
 
 PCB:
 
