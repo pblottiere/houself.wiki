@@ -68,7 +68,7 @@ TODO
 
 PCB (invalid size):
 
-[![PCB1][VoltageRegulatorCopperAbove](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/alim/svg/alim_etch_copper_bottom_mirror.png)]
+[![VoltageRegulatorCopperAbove](https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/alim/svg/alim_etch_copper_bottom_mirror.png)]
 
 ![PCB2][VoltageRegulatorCopperBelow]
 [VoltageRegulatorCopperBelow]: https://github.com/pblottiere/dominus/blob/master/doc/hardware/schematics/alim/svg/alim_etch_copper_bottom.png
